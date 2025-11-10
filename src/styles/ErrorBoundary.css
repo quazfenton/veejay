@@ -1,0 +1,148 @@
+.error-boundary {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+.error-container {
+  background: rgba(20, 0, 0, 0.95);
+  border: 3px solid #f00;
+  border-radius: 8px;
+  padding: 40px;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.5);
+}
+
+.error-container h1 {
+  color: #f00;
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px #f00;
+}
+
+.error-message {
+  color: #faa;
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.error-details {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid #f00;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.error-details h3 {
+  color: #f00;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.error-details pre {
+  color: #faa;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.error-details details {
+  margin-top: 15px;
+}
+
+.error-details summary {
+  color: #f00;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.error-details summary:hover {
+  text-decoration: underline;
+}
+
+.error-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.error-actions button {
+  padding: 15px 30px;
+  border: 2px solid;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.error-actions button.primary {
+  background: rgba(255, 0, 0, 0.2);
+  border-color: #f00;
+  color: #f00;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+.error-actions button.primary:hover {
+  background: rgba(255, 0, 0, 0.3);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+  transform: scale(1.05);
+}
+
+.error-actions button.secondary {
+  background: rgba(50, 50, 50, 0.5);
+  border-color: #666;
+  color: #aaa;
+}
+
+.error-actions button.secondary:hover {
+  background: rgba(80, 80, 80, 0.5);
+  border-color: #999;
+  color: #fff;
+}
+
+.error-help {
+  background: rgba(255, 200, 0, 0.1);
+  border: 1px solid rgba(255, 200, 0, 0.3);
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.error-help p {
+  color: #fc0;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.error-help ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.error-help li {
+  color: #fa0;
+  padding: 5px 0;
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.error-help li::before {
+  content: '→ ';
+  margin-right: 5px;
+}

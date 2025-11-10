@@ -1,0 +1,33 @@
+.performance-monitor {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  display: flex;
+  gap: 15px;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 8px 15px;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  backdrop-filter: blur(5px);
+}
+
+.perf-metric {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.perf-label {
+  color: #0aa;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.perf-value {
+  font-weight: bold;
+  font-size: 14px;
+  text-shadow: 0 0 5px currentColor;
+}

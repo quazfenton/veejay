@@ -1,0 +1,209 @@
+.diagnostics-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  backdrop-filter: blur(8px);
+}
+
+.diagnostics-panel {
+  background: rgba(0, 20, 20, 0.95);
+  border: 2px solid #0ff;
+  border-radius: 8px;
+  max-width: 700px;
+  max-height: 85vh;
+  width: 90%;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+.diagnostics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  border-bottom: 2px solid rgba(0, 255, 255, 0.3);
+}
+
+.diagnostics-header h2 {
+  color: #0ff;
+  font-size: 22px;
+  margin: 0;
+  text-shadow: 0 0 10px #0ff;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #0ff;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: all 0.2s;
+}
+
+.close-btn:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #0ff;
+  transform: scale(1.2);
+}
+
+.diagnostics-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 25px;
+}
+
+.diagnostics-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.diagnostics-content::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.diagnostics-content::-webkit-scrollbar-thumb {
+  background: #0ff;
+  border-radius: 4px;
+}
+
+.diag-section {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.diag-section h3 {
+  color: #0ff;
+  font-size: 16px;
+  margin: 0 0 15px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.diag-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+.diag-item:last-child {
+  border-bottom: none;
+}
+
+.diag-label {
+  color: #0aa;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.diag-value {
+  color: #0ff;
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+}
+
+.diag-value.success {
+  color: #0f0;
+}
+
+.diag-value.error {
+  color: #f00;
+}
+
+.diag-section.issues {
+  background: rgba(255, 200, 0, 0.1);
+  border-color: rgba(255, 200, 0, 0.5);
+}
+
+.diag-section.issues h3 {
+  color: #fc0;
+}
+
+.diag-section.issues ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.diag-section.issues li {
+  color: #fc0;
+  padding: 5px 0;
+  padding-left: 20px;
+  font-size: 13px;
+}
+
+.diag-section.issues li::before {
+  content: '⚠ ';
+  margin-right: 8px;
+}
+
+.diag-section.recommendations {
+  background: rgba(0, 200, 255, 0.05);
+  border-color: rgba(0, 200, 255, 0.3);
+}
+
+.diag-section.recommendations h3 {
+  color: #0cf;
+}
+
+.diag-section.recommendations ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.diag-section.recommendations li {
+  color: #0cf;
+  padding: 5px 0;
+  padding-left: 20px;
+  font-size: 13px;
+}
+
+.diag-section.recommendations li::before {
+  content: '→ ';
+  margin-right: 8px;
+}
+
+.diagnostics-actions {
+  display: flex;
+  gap: 10px;
+  padding: 20px 25px;
+  border-top: 2px solid rgba(0, 255, 255, 0.3);
+}
+
+.diagnostics-actions button {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #0ff;
+  background: rgba(0, 20, 20, 0.8);
+  color: #0ff;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.diagnostics-actions button:hover {
+  background: rgba(0, 255, 255, 0.1);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.copy-btn {
+  background: rgba(0, 100, 100, 0.5) !important;
+}

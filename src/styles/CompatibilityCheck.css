@@ -1,0 +1,147 @@
+.compat-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  backdrop-filter: blur(10px);
+}
+
+.compat-modal {
+  background: rgba(0, 20, 20, 0.95);
+  border: 2px solid #0ff;
+  border-radius: 8px;
+  padding: 30px;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+}
+
+.compat-modal h2 {
+  color: #0ff;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #0ff;
+}
+
+.compat-error {
+  background: rgba(255, 0, 100, 0.2);
+  border: 2px solid #f0f;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.compat-error p {
+  color: #f0f;
+  margin-bottom: 10px;
+}
+
+.compat-error ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.compat-error li {
+  color: #f0f;
+  padding: 5px 0;
+  padding-left: 20px;
+}
+
+.compat-error li::before {
+  content: '✓ ';
+  margin-right: 5px;
+}
+
+.compat-warnings {
+  background: rgba(255, 200, 0, 0.1);
+  border: 1px solid rgba(255, 200, 0, 0.5);
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.compat-warnings h3 {
+  color: #fc0;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.compat-warnings ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.compat-warnings li {
+  color: #fc0;
+  padding: 3px 0;
+  padding-left: 20px;
+}
+
+.compat-warnings li::before {
+  content: '⚠ ';
+  margin-right: 5px;
+}
+
+.compat-info {
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.compat-info h3 {
+  color: #0aa;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.compat-info ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.compat-info li {
+  color: #0aa;
+  padding: 2px 0;
+  font-size: 12px;
+  padding-left: 20px;
+}
+
+.compat-info li::before {
+  content: 'ℹ ';
+  margin-right: 5px;
+}
+
+.compat-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.compat-actions button {
+  padding: 12px 30px;
+  background: rgba(0, 20, 20, 0.9);
+  border: 2px solid #0ff;
+  color: #0ff;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-shadow: 0 0 5px #0ff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+  font-size: 14px;
+}
+
+.compat-actions button:hover {
+  background: rgba(0, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+  transform: scale(1.05);
+}

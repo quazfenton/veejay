@@ -1,0 +1,68 @@
+.layer-list {
+  margin-bottom: 15px;
+}
+
+.layer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.layer-item:hover {
+  background: rgba(0, 255, 255, 0.1);
+  border-color: rgba(0, 255, 255, 0.6);
+}
+
+.layer-item.selected {
+  background: rgba(0, 255, 255, 0.2);
+  border-color: #0ff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.layer-item.disabled {
+  opacity: 0.4;
+}
+
+.layer-name {
+  color: #0ff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.layer-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.effect-group {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: rgba(0, 100, 100, 0.1);
+  border-left: 2px solid #0aa;
+  border-radius: 2px;
+}
+
+.effect-group h4 {
+  color: #0aa;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  text-shadow: 0 0 3px #0aa;
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
